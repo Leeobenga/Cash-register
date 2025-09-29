@@ -1,0 +1,39 @@
+body{
+  background-color: hsl(248, 83%, 7%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#logo{
+  font-size: 1.6rem;
+}
+h1{
+  font-family: serif;
+  font-size: 2.4rem;
+}
+main{
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+}
+label{
+  font-family: serif;
+  margin: auto; 
+}
+#cash{
+  margin: 10px auto;
+  height: 25px;
+  width: 220px;
+}
+#purchase-btn{
+  width: 100px;
+  margin-top: 10px;
+  height: 30px;
+  background-color: #e3ad0a;
+  font-size: 1rem;
+}
+#change-due {
+  display: flex;
+  flex-direction: column;
+}
